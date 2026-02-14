@@ -1,4 +1,4 @@
-import { formatUTCDate } from "@/lib/dateutil";
+import { formatDate, formatUTCDate } from "@/lib/dateutil";
 import { useRef } from "react";
 
 export default function Certificate({
@@ -75,7 +75,7 @@ export default function Certificate({
           <div className="flex justify-between items-end mt-3 mb-3">
             <div>
               <p className="text-gray-500">Date</p>
-              <p className="font-semibold">{formatUTCDate(date)}</p>
+              <p className="font-semibold">{formatDate(date)}</p>
             </div>
             {/* SIGNATURE */}
             <div className="flex flex-col items-center mt-6">

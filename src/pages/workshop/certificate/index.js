@@ -36,6 +36,7 @@ function WorkShopCertificatePage() {
       });
 
       toast.success(response.data.message);
+      console.log(response.data.data);
       setCertificateData(response.data.data);
       setShowCertificate(true);
     } catch (error) {

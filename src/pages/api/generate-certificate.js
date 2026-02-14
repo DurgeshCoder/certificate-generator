@@ -3,6 +3,8 @@ export default async function handler(req, res) {
   if (req.method == "POST") {
     const { email, mobile_number, technology_id } = req.body;
 
+
+    
     // check the user exits in database or not
 
     const userExistsQuery =
